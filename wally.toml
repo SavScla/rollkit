@@ -6,4 +6,4 @@ license = "MIT"
 authors = ["SavScla"]
 realm = "shared"
 registry = "https://github.com/UpliftGames/wally-index"
-exclude = ["tests", "examples", "*.rbxm"]
+exclude = ["tests", "examples", "test.project.json", "*.rbxm"]
