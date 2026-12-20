@@ -1,0 +1,10 @@
+{
+  "name": "RollKitTest",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "RollKit": { "$path": "src" },
+      "RollKitTests": { "$path": "tests/RollKit.spec.luau" }
+    }
+  }
+}

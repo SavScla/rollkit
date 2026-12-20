@@ -1,0 +1,9 @@
+[package]
+name = "savscla/rollkit"
+description = "Weighted rarity rolls for Roblox RNG games: luck, pity, luck chains, fixed odds, 1-in-N odds and mutations"
+version = "0.1.0"
+license = "MIT"
+authors = ["SavScla"]
+realm = "shared"
+registry = "https://github.com/UpliftGames/wally-index"
+exclude = ["tests", "examples", "*.rbxm"]

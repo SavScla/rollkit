@@ -1,0 +1,5 @@
+# build output
+*.rbxm
+*.rbxl
+Packages/
+sourcemap.json
